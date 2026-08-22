@@ -1,5 +1,6 @@
-## Hi there 👋
+# Hi there, I'm Vivek! 👋
 
+Welcome to my little corner of GitHub. I'm an undergrad, most of the time you'll find me deep into code, building cool stuff, or grinding logic puzzles.
 <!--
 **Vivek8749/Vivek8749** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
