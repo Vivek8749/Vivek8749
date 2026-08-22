@@ -1,6 +1,13 @@
 # Hi there, I'm Vivek! 👋
 
 Welcome to my little corner of GitHub. I'm an undergrad, most of the time you'll find me deep into code, building cool stuff, or grinding logic puzzles.
+
+### 🛠️ Tech Stack & Tools
+
+*   **Languages:** C++, Python, JavaScript/TypeScript
+*   **Web Dev:** React.js, Node.js, Express.js, MongoDB, Socket.io
+*   **AI/ML:** PyTorch, LangChain
+*   **Tools & OS:** Linux, Wireshark, Git, GitHub, AWS, GCP
 <!--
 **Vivek8749/Vivek8749** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
